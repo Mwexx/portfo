@@ -25,7 +25,7 @@ app.use(securityHeaders);
 // Rate limiting (prevent spam)
 const limiter = rateLimit({
   windowMs: parseInt(process.env.RATE_LIMIT_WINDOW || '15') * 60 * 1000,
-  max: parseInt(process.env.RATE_LIMIT_MAX || '5'),
+  max: parseInt(process.env.RATE_LIMIT_MAX || '10'),
   message: {
     success: false,
     error: 'Too many requests. Please try again later.'
