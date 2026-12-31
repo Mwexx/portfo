@@ -4,8 +4,8 @@ const twilio = require('twilio');
 // Load from environment variables for security
 const accountSid = process.env.TWILIO_ACCOUNT_SID;
 const authToken = process.env.TWILIO_AUTH_TOKEN;
-const whatsappFrom = process.env.TWILIO_WHATSAPP_FROM; // e.g. 'whatsapp:+14155238886'
-const whatsappTo = process.env.WHATSAPP_TO; // e.g. 'whatsapp:+254104081145'
+const whatsappFrom = process.env.TWILIO_WHATSAPP_FROM; 
+const whatsappTo = process.env.WHATSAPP_TO; // e.g. 'whatsapp:+254113177888'
 
 const client = twilio(accountSid, authToken);
 
